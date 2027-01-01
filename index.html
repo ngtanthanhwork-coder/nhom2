@@ -898,7 +898,7 @@ if(d.a=='del'&&okM)put('spend',d.i);
 if(d.a=='sess'&&okA)put('cfg','ses',{v:nses()+1});
 if(d.a=='spend'&&okM){const n=$('#cn').value.trim(),w=$('#cw').value.trim(),v=tien($('#cv').value),to=$('#cto').value.trim();if(!n||!w||!to||!(v>0)){b.textContent='Nhập đủ nội dung, người chi, người nhận, số tiền';return}put('spend','c'+Date.now(),{n,v,who:w,to,d:$('#cd').value,x:$('#cx').checked})}};
 const dl=window.claude?.use?claude.use('downloads'):Promise.resolve(null);
-const API_URL='https://script.google.com/macros/s/AKfycbzjdNfjEYu9y9OMGJJBmhb5AbtE3UiLGTf8J9bYLbZA3vRgdkJGx3htQTuwnjoCGmiy/exec';
+const API_URL='https://script.google.com/macros/s/AKfycbxWwX6GVuGjGy1CSSpxFuX2V1eaOHHxPXoSLHm1VMbOi_uyMWjmvl3Q5bMF2fSdgKob/exec';
 function device(){const u=navigator.userAgent;let id='';try{id=localStorage.getItem('nhom2dev')||Math.random().toString(36).slice(2,6).toUpperCase();localStorage.setItem('nhom2dev',id)}catch(e){}
 const os=/iPhone/.test(u)?'iPhone':/iPad/.test(u)?'iPad':/Android/.test(u)?'Android':/Windows/.test(u)?'Máy tính Windows':/Mac/.test(u)?'Máy Mac':'Máy khác';
 const br=/Zalo/i.test(u)?'Zalo':/FBAN|FBAV/.test(u)?'Facebook':/Edg/.test(u)?'Edge':/CriOS|Chrome/.test(u)?'Chrome':/Firefox/.test(u)?'Firefox':/Safari/.test(u)?'Safari':'trình duyệt khác';
